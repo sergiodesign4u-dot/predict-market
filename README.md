@@ -144,3 +144,9 @@ Four rules that decide the rest. The full set, each with the measurement that pr
 - **Reading the source is not reading the page.** A missing value is a value. Measure the computed
   result, in a browser, at the rungs and one pixel either side, in both themes and in more than one
   engine.
+
+## Licence
+
+© 2026 Serhii Shevchenko. All rights reserved. You are welcome to read this repository, run it on your
+computer and quote it with a link. Any other use needs my written permission: see [`LICENSE`](LICENSE).
+Parts that belong to other people are listed in [`NOTICE.md`](NOTICE.md).

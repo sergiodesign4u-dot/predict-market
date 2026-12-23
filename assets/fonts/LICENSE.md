@@ -15,3 +15,6 @@ version is renamed. These files are unmodified subsets (latin, latin-ext) as
 produced by the Google Fonts API.
 
 Full licence text: https://openfontlicense.org
+
+The full licence texts stand beside the files: `OFL-spacegrotesk.txt`, `OFL-dmsans.txt`,
+`OFL-ibmplexmono.txt`.
